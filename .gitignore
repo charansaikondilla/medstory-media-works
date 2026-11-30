@@ -1,0 +1,21 @@
+# Publish only the website files; everything else in this folder stays local.
+/*
+!/.gitignore
+!/.nojekyll
+!/index.html
+!/about-us.html
+!/team.html
+!/learning-arena.html
+!/favicon.ico
+!/brand -4.png
+!/brand-5.png
+!/logo-brand-3-crop.jpg
+!/charan-team.png
+!/image-1.png
+!/team.png
+!/doctor-1.png
+!/doctor-2.png
+!/doctor-image-3.jpeg
+!/service-preview-sprite.png
+!/videos/
+.netlify
